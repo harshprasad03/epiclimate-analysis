@@ -169,48 +169,6 @@ The analysis pipeline consists of:
 
 ---
 
-## Sample Visualizations
-
-You can include screenshots such as:
-
-- Monthly Disease Trends
-- Disease Seasonality Heatmap
-- Forest Plot of Regression Coefficients
-- Lag Response Curves
-- India Disease Burden Map
-- Climate Zone Comparison
-- Mixed Effects Model Results
-
-Store them in:
-
-```
-images/
-```
-
-Example:
-
-```markdown
-## Results
-
-### Disease Seasonality
-
-![Seasonality](images/seasonality.png)
-
----
-
-### Lag Response Curves
-
-![Lag Curves](images/lag_response.png)
-
----
-
-### India Disease Burden
-
-![Disease Map](images/disease_map.png)
-```
-
----
-
 ## Future Improvements
 
 - Full Distributed Lag Nonlinear Models (DLNM)
