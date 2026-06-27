@@ -1,0 +1,6 @@
+Disease,Var_Mean_Ratio,Overdispersed,NegBin_AIC,AIC_Improvement,Sig_ACF_spikes_of_12,Autocorrelation_issue,LOO_Coef_Std,Sign_Consistent,Sens_Sign_Stable,Test_Corr,Direction_Acc
+Dengue,26757.9,True,2248.8,647752.4,0,False,0.1446,True,True,0.2993,0.489
+Malaria,17161.7,True,1717.9,355268.8,0,False,0.1531,True,False,0.0989,0.485
+Diarrhea,1063.2,True,2469.5,97963.8,5,True,0.0288,True,True,0.0507,0.521
+Chikungunya,4020.2,True,1879.4,140850.4,4,True,0.1684,True,True,-0.0666,0.5
+Cholera,1519.0,True,1724.6,94607.1,1,False,0.062,True,False,0.0303,0.5

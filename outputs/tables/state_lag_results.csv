@@ -1,0 +1,70 @@
+State,Variable,Best_Lag,Correlation,p_value,p_value_fdr,Significance,Climate_Zone
+Andhra Pradesh,LAI,1,-0.1711,0.080868,0.443855,ns,Semi-Arid
+Andhra Pradesh,Temp_C,0,0.1664,0.088313,0.453778,ns,Semi-Arid
+Andhra Pradesh,preci,6,-0.0554,0.583878,0.824035,ns,Semi-Arid
+Arunachal Pradesh,LAI,5,0.3468,0.076326,0.443855,ns,Tropical
+Arunachal Pradesh,Temp_C,6,0.2433,0.231118,0.687121,ns,Tropical
+Arunachal Pradesh,preci,0,0.4534,0.009148,0.105202,ns,Tropical
+Assam,LAI,6,-0.2394,0.014872,0.133022,ns,Tropical
+Assam,Temp_C,2,-0.1148,0.238943,0.687121,ns,Tropical
+Assam,preci,1,0.2842,0.00287,0.053316,ns,Tropical
+Bihar,LAI,4,0.1897,0.103138,0.464276,ns,Subtropical
+Bihar,Temp_C,0,-0.0904,0.428193,0.799791,ns,Subtropical
+Bihar,preci,0,0.3131,0.004968,0.077405,ns,Subtropical
+Chhattisgarh,LAI,2,0.3246,0.003511,0.060565,ns,Subtropical
+Chhattisgarh,Temp_C,6,0.4004,0.000371,0.01629,*,Subtropical
+Chhattisgarh,preci,0,0.5386,0.0,0.0,***,Subtropical
+Gujarat,LAI,3,0.2648,0.003203,0.057298,ns,Arid
+Gujarat,Temp_C,2,-0.2669,0.002849,0.053316,ns,Arid
+Gujarat,preci,2,0.2266,0.011727,0.120514,ns,Arid
+Haryana,LAI,6,0.2306,0.103463,0.464276,ns,Temperate
+Haryana,Temp_C,0,0.2135,0.110747,0.467615,ns,Temperate
+Haryana,preci,3,0.2608,0.05682,0.377405,ns,Temperate
+Himachal Pradesh,LAI,5,0.1582,0.267506,0.687121,ns,Temperate
+Himachal Pradesh,Temp_C,1,-0.3287,0.014287,0.131722,ns,Temperate
+Himachal Pradesh,preci,5,0.1748,0.219838,0.678658,ns,Temperate
+Jammu and Kashmir,LAI,0,0.2639,0.06134,0.379836,ns,Temperate
+Jammu and Kashmir,Temp_C,1,0.1674,0.245186,0.687121,ns,Temperate
+Jammu and Kashmir,preci,1,-0.2379,0.096239,0.464276,ns,Temperate
+Jharkhand,LAI,5,-0.1591,0.194862,0.665611,ns,Subtropical
+Jharkhand,Temp_C,5,0.2782,0.021621,0.171196,ns,Subtropical
+Jharkhand,preci,1,0.2911,0.013123,0.129355,ns,Subtropical
+Karnataka,LAI,5,0.2796,0.000935,0.031636,*,Semi-Arid
+Karnataka,Temp_C,2,-0.2858,0.000619,0.023444,*,Semi-Arid
+Karnataka,preci,2,0.3338,5.6e-05,0.005957,**,Semi-Arid
+Kerala,LAI,5,0.2878,0.005401,0.078118,ns,Tropical
+Kerala,Temp_C,4,-0.1882,0.070785,0.422088,ns,Tropical
+Kerala,preci,1,0.3427,0.000631,0.023444,*,Tropical
+Madhya Pradesh,LAI,2,0.3667,0.000139,0.009591,**,Semi-Arid
+Madhya Pradesh,Temp_C,6,0.3893,6.8e-05,0.005957,**,Semi-Arid
+Madhya Pradesh,preci,1,0.4526,1e-06,0.000161,***,Semi-Arid
+Maharashtra,LAI,3,0.0589,0.481774,0.799791,ns,Semi-Arid
+Maharashtra,Temp_C,2,-0.2521,0.002142,0.047027,*,Semi-Arid
+Maharashtra,preci,6,-0.2491,0.002792,0.053316,ns,Semi-Arid
+Odisha,LAI,2,0.1448,0.13849,0.552815,ns,Tropical
+Odisha,Temp_C,0,-0.2011,0.036934,0.266256,ns,Tropical
+Odisha,preci,0,0.3384,0.000341,0.01629,*,Tropical
+Puducherry,LAI,2,-0.1164,0.596816,0.824035,ns,Tropical
+Puducherry,Temp_C,5,-0.5713,0.008504,0.100181,ns,Tropical
+Puducherry,preci,4,-0.1734,0.45234,0.799791,ns,Tropical
+Punjab,LAI,1,0.2782,0.013653,0.131722,ns,Temperate
+Punjab,Temp_C,0,0.2887,0.009884,0.111023,ns,Temperate
+Punjab,preci,1,0.1996,0.079696,0.443855,ns,Temperate
+Rajasthan,LAI,1,0.3645,0.001304,0.037049,*,Arid
+Rajasthan,Temp_C,1,-0.195,0.093689,0.464276,ns,Arid
+Rajasthan,preci,0,0.1229,0.290019,0.704013,ns,Arid
+Tamil Nadu,LAI,2,-0.1565,0.064859,0.396543,ns,Tropical
+Tamil Nadu,Temp_C,0,0.2318,0.005499,0.078118,ns,Tropical
+Tamil Nadu,preci,0,-0.0984,0.243927,0.687121,ns,Tropical
+Telangana,LAI,6,0.082,0.472592,0.799791,ns,Semi-Arid
+Telangana,Temp_C,5,0.1497,0.184917,0.658606,ns,Semi-Arid
+Telangana,preci,2,0.2786,0.010754,0.115248,ns,Semi-Arid
+Uttar Pradesh,LAI,6,0.1487,0.206147,0.670349,ns,Subtropical
+Uttar Pradesh,Temp_C,2,-0.2674,0.017957,0.152162,ns,Subtropical
+Uttar Pradesh,preci,4,0.1242,0.285212,0.700431,ns,Subtropical
+Uttarakhand,LAI,5,0.2939,0.058851,0.377405,ns,Temperate
+Uttarakhand,Temp_C,5,0.2689,0.085039,0.446455,ns,Temperate
+Uttarakhand,preci,1,-0.1497,0.320823,0.734256,ns,Temperate
+West Bengal,LAI,3,0.1389,0.13021,0.528682,ns,Tropical
+West Bengal,Temp_C,3,-0.2473,0.006471,0.084817,ns,Tropical
+West Bengal,preci,5,-0.2484,0.006673,0.084817,ns,Tropical

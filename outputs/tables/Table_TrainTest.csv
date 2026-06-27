@@ -1,0 +1,6 @@
+Disease,Train_n,Test_n,Test_Corr,Test_Corr_pval,Test_MAE,Direction_Acc
+Dengue,95,47,0.2993,0.041,2715.6,0.489
+Malaria,81,33,0.0989,0.5841,1780.7,0.485
+Diarrhea,97,48,0.0507,0.7319,1197.0,0.521
+Chikungunya,93,42,-0.0666,0.6752,602.5,0.5
+Cholera,87,30,0.0303,0.8738,542.5,0.5

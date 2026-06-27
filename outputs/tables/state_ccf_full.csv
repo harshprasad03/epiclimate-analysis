@@ -1,0 +1,484 @@
+State,Variable,Lag,Correlation,p_value,p_value_fdr,significant,Significance
+Andhra Pradesh,Temp_C,0,0.1664,0.088313,0.453778,False,ns
+Andhra Pradesh,Temp_C,1,0.0563,0.568247,0.819293,False,ns
+Andhra Pradesh,Temp_C,2,-0.1287,0.192805,0.665611,False,ns
+Andhra Pradesh,Temp_C,3,-0.001,0.991993,0.996634,False,ns
+Andhra Pradesh,Temp_C,4,0.0286,0.775667,0.923975,False,ns
+Andhra Pradesh,Temp_C,5,-0.1237,0.217876,0.678658,False,ns
+Andhra Pradesh,Temp_C,6,-0.1269,0.208183,0.670349,False,ns
+Andhra Pradesh,preci,0,-0.0304,0.756908,0.921691,False,ns
+Andhra Pradesh,preci,1,-0.0241,0.807107,0.928162,False,ns
+Andhra Pradesh,preci,2,0.0348,0.72594,0.908365,False,ns
+Andhra Pradesh,preci,3,-0.0071,0.943073,0.975384,False,ns
+Andhra Pradesh,preci,4,-0.0461,0.645177,0.860138,False,ns
+Andhra Pradesh,preci,5,-0.0383,0.704006,0.897001,False,ns
+Andhra Pradesh,preci,6,-0.0554,0.583878,0.824035,False,ns
+Andhra Pradesh,LAI,0,-0.0733,0.455286,0.799791,False,ns
+Andhra Pradesh,LAI,1,-0.1711,0.080868,0.443855,False,ns
+Andhra Pradesh,LAI,2,-0.1211,0.220599,0.678658,False,ns
+Andhra Pradesh,LAI,3,-0.0126,0.899866,0.968663,False,ns
+Andhra Pradesh,LAI,4,-0.0758,0.44878,0.799791,False,ns
+Andhra Pradesh,LAI,5,0.1594,0.111337,0.467615,False,ns
+Andhra Pradesh,LAI,6,0.003,0.976333,0.992777,False,ns
+Arunachal Pradesh,Temp_C,0,0.1177,0.521112,0.814554,False,ns
+Arunachal Pradesh,Temp_C,1,0.1252,0.502293,0.806005,False,ns
+Arunachal Pradesh,Temp_C,2,0.0865,0.649516,0.860138,False,ns
+Arunachal Pradesh,Temp_C,3,0.1575,0.414446,0.791215,False,ns
+Arunachal Pradesh,Temp_C,4,-0.0433,0.826976,0.935432,False,ns
+Arunachal Pradesh,Temp_C,5,0.1114,0.580259,0.824035,False,ns
+Arunachal Pradesh,Temp_C,6,0.2433,0.231118,0.687121,False,ns
+Arunachal Pradesh,preci,0,0.4534,0.009148,0.105202,False,ns
+Arunachal Pradesh,preci,1,0.133,0.47573,0.799791,False,ns
+Arunachal Pradesh,preci,2,0.0718,0.706124,0.897001,False,ns
+Arunachal Pradesh,preci,3,-0.1626,0.399307,0.774559,False,ns
+Arunachal Pradesh,preci,4,-0.05,0.800555,0.92602,False,ns
+Arunachal Pradesh,preci,5,-0.1725,0.389607,0.762266,False,ns
+Arunachal Pradesh,preci,6,0.1834,0.36981,0.747357,False,ns
+Arunachal Pradesh,LAI,0,-0.1458,0.425838,0.799791,False,ns
+Arunachal Pradesh,LAI,1,-0.2522,0.171047,0.627926,False,ns
+Arunachal Pradesh,LAI,2,0.1735,0.359237,0.736886,False,ns
+Arunachal Pradesh,LAI,3,0.2609,0.171607,0.627926,False,ns
+Arunachal Pradesh,LAI,4,0.2138,0.274564,0.687121,False,ns
+Arunachal Pradesh,LAI,5,0.3468,0.076326,0.443855,False,ns
+Arunachal Pradesh,LAI,6,0.0894,0.664006,0.871991,False,ns
+Assam,Temp_C,0,0.034,0.725536,0.908365,False,ns
+Assam,Temp_C,1,-0.0276,0.776772,0.923975,False,ns
+Assam,Temp_C,2,-0.1148,0.238943,0.687121,False,ns
+Assam,Temp_C,3,-0.0398,0.685574,0.88538,False,ns
+Assam,Temp_C,4,-0.0923,0.349105,0.736886,False,ns
+Assam,Temp_C,5,-0.0774,0.434595,0.799791,False,ns
+Assam,Temp_C,6,-0.0336,0.736404,0.913746,False,ns
+Assam,preci,0,0.1057,0.274009,0.687121,False,ns
+Assam,preci,1,0.2842,0.00287,0.053316,False,ns
+Assam,preci,2,0.0908,0.352291,0.736886,False,ns
+Assam,preci,3,-0.1296,0.185446,0.658606,False,ns
+Assam,preci,4,-0.1127,0.252368,0.687121,False,ns
+Assam,preci,5,-0.1103,0.264996,0.687121,False,ns
+Assam,preci,6,0.0103,0.918075,0.968663,False,ns
+Assam,LAI,0,0.0007,0.9946,0.996663,False,ns
+Assam,LAI,1,-0.0952,0.326998,0.736886,False,ns
+Assam,LAI,2,-0.1916,0.048093,0.327168,False,ns
+Assam,LAI,3,0.0194,0.843711,0.945504,False,ns
+Assam,LAI,4,0.1273,0.195687,0.665611,False,ns
+Assam,LAI,5,0.0453,0.648145,0.860138,False,ns
+Assam,LAI,6,-0.2394,0.014872,0.133022,False,ns
+Bihar,Temp_C,0,-0.0904,0.428193,0.799791,False,ns
+Bihar,Temp_C,1,-0.0486,0.672506,0.878882,False,ns
+Bihar,Temp_C,2,-0.0873,0.450416,0.799791,False,ns
+Bihar,Temp_C,3,-0.0141,0.90377,0.968663,False,ns
+Bihar,Temp_C,4,0.0745,0.525069,0.815461,False,ns
+Bihar,Temp_C,5,-0.0306,0.795817,0.92602,False,ns
+Bihar,Temp_C,6,-0.0801,0.500581,0.805935,False,ns
+Bihar,preci,0,0.3131,0.004968,0.077405,False,ns
+Bihar,preci,1,0.1324,0.247893,0.687121,False,ns
+Bihar,preci,2,0.1127,0.32898,0.736886,False,ns
+Bihar,preci,3,-0.0604,0.604496,0.827115,False,ns
+Bihar,preci,4,-0.133,0.25514,0.687121,False,ns
+Bihar,preci,5,-0.083,0.481924,0.799791,False,ns
+Bihar,preci,6,-0.1052,0.375746,0.750457,False,ns
+Bihar,LAI,0,-0.1062,0.351407,0.736886,False,ns
+Bihar,LAI,1,-0.0037,0.974118,0.992777,False,ns
+Bihar,LAI,2,0.1876,0.10222,0.464276,False,ns
+Bihar,LAI,3,0.1884,0.103196,0.464276,False,ns
+Bihar,LAI,4,0.1897,0.103138,0.464276,False,ns
+Bihar,LAI,5,-0.0699,0.553949,0.81554,False,ns
+Bihar,LAI,6,0.0278,0.815436,0.928162,False,ns
+Chhattisgarh,Temp_C,0,-0.123,0.273801,0.687121,False,ns
+Chhattisgarh,Temp_C,1,-0.2358,0.03526,0.262009,False,ns
+Chhattisgarh,Temp_C,2,-0.3216,0.003847,0.064072,False,ns
+Chhattisgarh,Temp_C,3,-0.2159,0.057686,0.377405,False,ns
+Chhattisgarh,Temp_C,4,0.0664,0.56613,0.819293,False,ns
+Chhattisgarh,Temp_C,5,0.2748,0.016287,0.140475,False,ns
+Chhattisgarh,Temp_C,6,0.4004,0.000371,0.01629,True,*
+Chhattisgarh,preci,0,0.5386,0.0,0.0,True,***
+Chhattisgarh,preci,1,0.35,0.001458,0.037801,True,*
+Chhattisgarh,preci,2,0.1286,0.258833,0.687121,False,ns
+Chhattisgarh,preci,3,-0.1901,0.095477,0.464276,False,ns
+Chhattisgarh,preci,4,-0.413,0.000189,0.010519,True,*
+Chhattisgarh,preci,5,-0.3101,0.0064,0.084817,False,ns
+Chhattisgarh,preci,6,-0.1446,0.215712,0.678658,False,ns
+Chhattisgarh,LAI,0,-0.2251,0.043369,0.303583,False,ns
+Chhattisgarh,LAI,1,-0.0264,0.81612,0.928162,False,ns
+Chhattisgarh,LAI,2,0.3246,0.003511,0.060565,False,ns
+Chhattisgarh,LAI,3,0.1541,0.178048,0.646595,False,ns
+Chhattisgarh,LAI,4,-0.0157,0.892175,0.968361,False,ns
+Chhattisgarh,LAI,5,-0.1554,0.18006,0.649022,False,ns
+Chhattisgarh,LAI,6,-0.264,0.022117,0.172299,False,ns
+Gujarat,Temp_C,0,0.0667,0.460205,0.799791,False,ns
+Gujarat,Temp_C,1,-0.0999,0.269823,0.687121,False,ns
+Gujarat,Temp_C,2,-0.2669,0.002849,0.053316,False,ns
+Gujarat,Temp_C,3,-0.0358,0.695566,0.893369,False,ns
+Gujarat,Temp_C,4,0.0864,0.346107,0.736886,False,ns
+Gujarat,Temp_C,5,0.1363,0.137663,0.552815,False,ns
+Gujarat,Temp_C,6,0.0547,0.554759,0.81554,False,ns
+Gujarat,preci,0,0.0962,0.285683,0.700431,False,ns
+Gujarat,preci,1,0.1,0.268986,0.687121,False,ns
+Gujarat,preci,2,0.2266,0.011727,0.120514,False,ns
+Gujarat,preci,3,0.0154,0.865882,0.957875,False,ns
+Gujarat,preci,4,-0.1013,0.268686,0.687121,False,ns
+Gujarat,preci,5,-0.2148,0.018472,0.153827,False,ns
+Gujarat,preci,6,-0.1416,0.124607,0.518838,False,ns
+Gujarat,LAI,0,-0.1288,0.152244,0.593015,False,ns
+Gujarat,LAI,1,0.0017,0.985476,0.995784,False,ns
+Gujarat,LAI,2,-0.0224,0.805869,0.928162,False,ns
+Gujarat,LAI,3,0.2648,0.003203,0.057298,False,ns
+Gujarat,LAI,4,0.1478,0.105811,0.464276,False,ns
+Gujarat,LAI,5,0.0418,0.650001,0.860138,False,ns
+Gujarat,LAI,6,-0.1509,0.101341,0.464276,False,ns
+Haryana,Temp_C,0,0.2135,0.110747,0.467615,False,ns
+Haryana,Temp_C,1,-0.1458,0.283505,0.700431,False,ns
+Haryana,Temp_C,2,-0.1774,0.195048,0.665611,False,ns
+Haryana,Temp_C,3,-0.1745,0.206947,0.670349,False,ns
+Haryana,Temp_C,4,-0.0061,0.965657,0.992367,False,ns
+Haryana,Temp_C,5,0.0835,0.556139,0.81554,False,ns
+Haryana,Temp_C,6,0.0113,0.937081,0.975384,False,ns
+Haryana,preci,0,0.1066,0.430127,0.799791,False,ns
+Haryana,preci,1,0.2181,0.106378,0.464276,False,ns
+Haryana,preci,2,0.2363,0.08236,0.445471,False,ns
+Haryana,preci,3,0.2608,0.05682,0.377405,False,ns
+Haryana,preci,4,-0.1176,0.401713,0.774563,False,ns
+Haryana,preci,5,-0.058,0.683163,0.884632,False,ns
+Haryana,preci,6,0.2286,0.106697,0.464276,False,ns
+Haryana,LAI,0,0.0639,0.636963,0.856973,False,ns
+Haryana,LAI,1,0.0068,0.960189,0.989516,False,ns
+Haryana,LAI,2,0.1298,0.344956,0.736886,False,ns
+Haryana,LAI,3,0.0524,0.706947,0.897001,False,ns
+Haryana,LAI,4,-0.061,0.664374,0.871991,False,ns
+Haryana,LAI,5,-0.1719,0.223094,0.68199,False,ns
+Haryana,LAI,6,0.2306,0.103463,0.464276,False,ns
+Himachal Pradesh,Temp_C,0,-0.0734,0.591018,0.824035,False,ns
+Himachal Pradesh,Temp_C,1,-0.3287,0.014287,0.131722,False,ns
+Himachal Pradesh,Temp_C,2,-0.0549,0.693158,0.892788,False,ns
+Himachal Pradesh,Temp_C,3,0.1009,0.47208,0.799791,False,ns
+Himachal Pradesh,Temp_C,4,0.0957,0.499726,0.805935,False,ns
+Himachal Pradesh,Temp_C,5,-0.0678,0.636319,0.856973,False,ns
+Himachal Pradesh,Temp_C,6,-0.1088,0.451849,0.799791,False,ns
+Himachal Pradesh,preci,0,0.1641,0.226724,0.687121,False,ns
+Himachal Pradesh,preci,1,-0.0809,0.557201,0.81554,False,ns
+Himachal Pradesh,preci,2,-0.142,0.305813,0.713564,False,ns
+Himachal Pradesh,preci,3,-0.0387,0.782968,0.923975,False,ns
+Himachal Pradesh,preci,4,-0.0465,0.743522,0.918468,False,ns
+Himachal Pradesh,preci,5,0.1748,0.219838,0.678658,False,ns
+Himachal Pradesh,preci,6,-0.0179,0.901995,0.968663,False,ns
+Himachal Pradesh,LAI,0,0.107,0.432551,0.799791,False,ns
+Himachal Pradesh,LAI,1,0.0141,0.918819,0.968663,False,ns
+Himachal Pradesh,LAI,2,-0.127,0.360052,0.736886,False,ns
+Himachal Pradesh,LAI,3,-0.0208,0.882504,0.963944,False,ns
+Himachal Pradesh,LAI,4,0.14,0.322282,0.734256,False,ns
+Himachal Pradesh,LAI,5,0.1582,0.267506,0.687121,False,ns
+Himachal Pradesh,LAI,6,0.1245,0.388916,0.762266,False,ns
+Jammu and Kashmir,Temp_C,0,0.1437,0.314385,0.726545,False,ns
+Jammu and Kashmir,Temp_C,1,0.1674,0.245186,0.687121,False,ns
+Jammu and Kashmir,Temp_C,2,-0.1057,0.46999,0.799791,False,ns
+Jammu and Kashmir,Temp_C,3,-0.1393,0.344999,0.736886,False,ns
+Jammu and Kashmir,Temp_C,4,0.0164,0.913043,0.968663,False,ns
+Jammu and Kashmir,Temp_C,5,0.1333,0.377126,0.750457,False,ns
+Jammu and Kashmir,Temp_C,6,0.1519,0.319148,0.73404,False,ns
+Jammu and Kashmir,preci,0,0.2162,0.127486,0.526288,False,ns
+Jammu and Kashmir,preci,1,-0.2379,0.096239,0.464276,False,ns
+Jammu and Kashmir,preci,2,-0.1416,0.331713,0.736886,False,ns
+Jammu and Kashmir,preci,3,-0.0787,0.59508,0.824035,False,ns
+Jammu and Kashmir,preci,4,-0.174,0.242058,0.687121,False,ns
+Jammu and Kashmir,preci,5,0.2093,0.162636,0.618529,False,ns
+Jammu and Kashmir,preci,6,-0.0518,0.735179,0.913746,False,ns
+Jammu and Kashmir,LAI,0,0.2639,0.06134,0.379836,False,ns
+Jammu and Kashmir,LAI,1,-0.0122,0.932834,0.973129,False,ns
+Jammu and Kashmir,LAI,2,-0.1675,0.249911,0.687121,False,ns
+Jammu and Kashmir,LAI,3,-0.1085,0.462967,0.799791,False,ns
+Jammu and Kashmir,LAI,4,0.0225,0.880581,0.963944,False,ns
+Jammu and Kashmir,LAI,5,-0.0225,0.882051,0.963944,False,ns
+Jammu and Kashmir,LAI,6,0.047,0.75938,0.921691,False,ns
+Jharkhand,Temp_C,0,-0.0134,0.910548,0.968663,False,ns
+Jharkhand,Temp_C,1,-0.087,0.467449,0.799791,False,ns
+Jharkhand,Temp_C,2,0.0203,0.866649,0.957875,False,ns
+Jharkhand,Temp_C,3,-0.0177,0.884114,0.963944,False,ns
+Jharkhand,Temp_C,4,-0.1073,0.380259,0.752726,False,ns
+Jharkhand,Temp_C,5,0.2782,0.021621,0.171196,False,ns
+Jharkhand,Temp_C,6,0.072,0.562328,0.818086,False,ns
+Jharkhand,preci,0,0.2555,0.029126,0.21981,False,ns
+Jharkhand,preci,1,0.2911,0.013123,0.129355,False,ns
+Jharkhand,preci,2,0.0638,0.597258,0.824035,False,ns
+Jharkhand,preci,3,-0.0421,0.729612,0.910601,False,ns
+Jharkhand,preci,4,-0.1134,0.353678,0.736886,False,ns
+Jharkhand,preci,5,-0.118,0.337893,0.736886,False,ns
+Jharkhand,preci,6,0.0851,0.493588,0.805416,False,ns
+Jharkhand,LAI,0,-0.0718,0.546287,0.81554,False,ns
+Jharkhand,LAI,1,-0.0265,0.824988,0.935374,False,ns
+Jharkhand,LAI,2,0.1234,0.305416,0.713564,False,ns
+Jharkhand,LAI,3,-0.064,0.598833,0.824035,False,ns
+Jharkhand,LAI,4,-0.0284,0.816706,0.928162,False,ns
+Jharkhand,LAI,5,-0.1591,0.194862,0.665611,False,ns
+Jharkhand,LAI,6,0.0316,0.799596,0.92602,False,ns
+Karnataka,Temp_C,0,0.146,0.083007,0.445471,False,ns
+Karnataka,Temp_C,1,-0.1002,0.237179,0.687121,False,ns
+Karnataka,Temp_C,2,-0.2858,0.000619,0.023444,True,*
+Karnataka,Temp_C,3,-0.2557,0.002383,0.050043,False,ns
+Karnataka,Temp_C,4,-0.2679,0.001487,0.037801,True,*
+Karnataka,Temp_C,5,-0.147,0.086491,0.449195,False,ns
+Karnataka,Temp_C,6,-0.0365,0.673264,0.878882,False,ns
+Karnataka,preci,0,0.2049,0.014454,0.131722,False,ns
+Karnataka,preci,1,0.3274,7.4e-05,0.005957,True,**
+Karnataka,preci,2,0.3338,5.6e-05,0.005957,True,**
+Karnataka,preci,3,0.2427,0.003988,0.064207,False,ns
+Karnataka,preci,4,0.1025,0.231579,0.687121,False,ns
+Karnataka,preci,5,0.0572,0.506553,0.806864,False,ns
+Karnataka,preci,6,-0.2383,0.005208,0.078118,False,ns
+Karnataka,LAI,0,-0.2129,0.010976,0.115248,False,ns
+Karnataka,LAI,1,-0.1501,0.075567,0.443855,False,ns
+Karnataka,LAI,2,-0.1177,0.166018,0.626054,False,ns
+Karnataka,LAI,3,-0.0248,0.772254,0.923975,False,ns
+Karnataka,LAI,4,0.2081,0.014302,0.131722,False,ns
+Karnataka,LAI,5,0.2796,0.000935,0.031636,True,*
+Karnataka,LAI,6,0.2668,0.001687,0.040741,True,*
+Kerala,Temp_C,0,0.052,0.612765,0.836061,False,ns
+Kerala,Temp_C,1,0.0874,0.397293,0.77376,False,ns
+Kerala,Temp_C,2,-0.1146,0.268755,0.687121,False,ns
+Kerala,Temp_C,3,-0.073,0.48458,0.799791,False,ns
+Kerala,Temp_C,4,-0.1882,0.070785,0.422088,False,ns
+Kerala,Temp_C,5,-0.1208,0.251191,0.687121,False,ns
+Kerala,Temp_C,6,0.0437,0.680531,0.883593,False,ns
+Kerala,preci,0,0.0794,0.439687,0.799791,False,ns
+Kerala,preci,1,0.3427,0.000631,0.023444,True,*
+Kerala,preci,2,0.1161,0.262675,0.687121,False,ns
+Kerala,preci,3,0.1291,0.215015,0.678658,False,ns
+Kerala,preci,4,-0.0621,0.554267,0.81554,False,ns
+Kerala,preci,5,-0.1806,0.084952,0.446455,False,ns
+Kerala,preci,6,-0.1984,0.059421,0.377405,False,ns
+Kerala,LAI,0,-0.1133,0.269211,0.687121,False,ns
+Kerala,LAI,1,-0.0001,0.999299,0.999299,False,ns
+Kerala,LAI,2,0.101,0.330115,0.736886,False,ns
+Kerala,LAI,3,0.1091,0.295379,0.708427,False,ns
+Kerala,LAI,4,0.1064,0.309974,0.719795,False,ns
+Kerala,LAI,5,0.2878,0.005401,0.078118,False,ns
+Kerala,LAI,6,0.199,0.05857,0.377405,False,ns
+Madhya Pradesh,Temp_C,0,-0.18,0.0661,0.399079,False,ns
+Madhya Pradesh,Temp_C,1,-0.3574,0.000196,0.010519,True,*
+Madhya Pradesh,Temp_C,2,-0.3184,0.001048,0.031636,True,*
+Madhya Pradesh,Temp_C,3,-0.0722,0.470572,0.799791,False,ns
+Madhya Pradesh,Temp_C,4,0.1142,0.255462,0.687121,False,ns
+Madhya Pradesh,Temp_C,5,0.249,0.01247,0.125479,False,ns
+Madhya Pradesh,Temp_C,6,0.3893,6.8e-05,0.005957,True,**
+Madhya Pradesh,preci,0,0.4522,1e-06,0.000161,True,***
+Madhya Pradesh,preci,1,0.4526,1e-06,0.000161,True,***
+Madhya Pradesh,preci,2,0.0886,0.37375,0.750457,False,ns
+Madhya Pradesh,preci,3,-0.1456,0.144181,0.566999,False,ns
+Madhya Pradesh,preci,4,-0.3229,0.000988,0.031636,True,*
+Madhya Pradesh,preci,5,-0.2639,0.007982,0.097663,False,ns
+Madhya Pradesh,preci,6,-0.1292,0.202542,0.670349,False,ns
+Madhya Pradesh,LAI,0,0.009,0.927743,0.973129,False,ns
+Madhya Pradesh,LAI,1,0.2153,0.028198,0.216185,False,ns
+Madhya Pradesh,LAI,2,0.3667,0.000139,0.009591,True,**
+Madhya Pradesh,LAI,3,0.203,0.040693,0.28904,False,ns
+Madhya Pradesh,LAI,4,0.0362,0.71941,0.906553,False,ns
+Madhya Pradesh,LAI,5,-0.1123,0.266117,0.687121,False,ns
+Madhya Pradesh,LAI,6,-0.3096,0.00182,0.04186,True,*
+Maharashtra,Temp_C,0,0.0085,0.918717,0.968663,False,ns
+Maharashtra,Temp_C,1,-0.1926,0.019446,0.159194,False,ns
+Maharashtra,Temp_C,2,-0.2521,0.002142,0.047027,True,*
+Maharashtra,Temp_C,3,-0.1908,0.02155,0.171196,False,ns
+Maharashtra,Temp_C,4,-0.0142,0.866117,0.957875,False,ns
+Maharashtra,Temp_C,5,0.1576,0.060166,0.377405,False,ns
+Maharashtra,Temp_C,6,0.1683,0.045324,0.312736,False,ns
+Maharashtra,preci,0,0.1141,0.167207,0.626054,False,ns
+Maharashtra,preci,1,0.1446,0.080552,0.443855,False,ns
+Maharashtra,preci,2,0.1052,0.206199,0.670349,False,ns
+Maharashtra,preci,3,0.0062,0.94095,0.975384,False,ns
+Maharashtra,preci,4,-0.115,0.169942,0.627926,False,ns
+Maharashtra,preci,5,-0.2265,0.006524,0.084817,False,ns
+Maharashtra,preci,6,-0.2491,0.002792,0.053316,False,ns
+Maharashtra,LAI,0,-0.0194,0.814652,0.928162,False,ns
+Maharashtra,LAI,1,0.037,0.656535,0.866411,False,ns
+Maharashtra,LAI,2,0.0457,0.584153,0.824035,False,ns
+Maharashtra,LAI,3,0.0589,0.481774,0.799791,False,ns
+Maharashtra,LAI,4,0.05,0.552049,0.81554,False,ns
+Maharashtra,LAI,5,0.0585,0.487903,0.799791,False,ns
+Maharashtra,LAI,6,-0.0084,0.920531,0.968663,False,ns
+Odisha,Temp_C,0,-0.2011,0.036934,0.266256,False,ns
+Odisha,Temp_C,1,-0.1592,0.101491,0.464276,False,ns
+Odisha,Temp_C,2,-0.128,0.190841,0.665611,False,ns
+Odisha,Temp_C,3,0.0484,0.623749,0.84865,False,ns
+Odisha,Temp_C,4,0.0527,0.595003,0.824035,False,ns
+Odisha,Temp_C,5,0.0374,0.707572,0.897001,False,ns
+Odisha,Temp_C,6,0.0309,0.758001,0.921691,False,ns
+Odisha,preci,0,0.3384,0.000341,0.01629,True,*
+Odisha,preci,1,0.058,0.553186,0.81554,False,ns
+Odisha,preci,2,-0.0406,0.679104,0.883593,False,ns
+Odisha,preci,3,-0.172,0.079265,0.443855,False,ns
+Odisha,preci,4,-0.1247,0.207071,0.670349,False,ns
+Odisha,preci,5,0.0675,0.497913,0.805935,False,ns
+Odisha,preci,6,-0.0119,0.905684,0.968663,False,ns
+Odisha,LAI,0,0.0449,0.644152,0.860138,False,ns
+Odisha,LAI,1,0.0815,0.40412,0.774563,False,ns
+Odisha,LAI,2,0.1448,0.13849,0.552815,False,ns
+Odisha,LAI,3,-0.0109,0.911867,0.968663,False,ns
+Odisha,LAI,4,-0.0622,0.530376,0.815461,False,ns
+Odisha,LAI,5,-0.1092,0.272252,0.687121,False,ns
+Odisha,LAI,6,-0.0709,0.478822,0.799791,False,ns
+Puducherry,Temp_C,0,0.126,0.548547,0.81554,False,ns
+Puducherry,Temp_C,1,-0.0785,0.715327,0.904458,False,ns
+Puducherry,Temp_C,2,0.193,0.377559,0.750457,False,ns
+Puducherry,Temp_C,3,0.1691,0.451985,0.799791,False,ns
+Puducherry,Temp_C,4,0.3411,0.130255,0.528682,False,ns
+Puducherry,Temp_C,5,-0.5713,0.008504,0.100181,False,ns
+Puducherry,Temp_C,6,-0.0023,0.992507,0.996634,False,ns
+Puducherry,preci,0,-0.127,0.545313,0.81554,False,ns
+Puducherry,preci,1,-0.0187,0.930914,0.973129,False,ns
+Puducherry,preci,2,-0.1282,0.559793,0.816858,False,ns
+Puducherry,preci,3,-0.0593,0.793251,0.92546,False,ns
+Puducherry,preci,4,-0.1734,0.45234,0.799791,False,ns
+Puducherry,preci,5,0.1685,0.477612,0.799791,False,ns
+Puducherry,preci,6,-0.1517,0.535199,0.815461,False,ns
+Puducherry,LAI,0,0.0578,0.78392,0.923975,False,ns
+Puducherry,LAI,1,-0.1124,0.601116,0.824827,False,ns
+Puducherry,LAI,2,-0.1164,0.596816,0.824035,False,ns
+Puducherry,LAI,3,0.053,0.814637,0.928162,False,ns
+Puducherry,LAI,4,-0.1102,0.634469,0.856973,False,ns
+Puducherry,LAI,5,0.0441,0.853398,0.951943,False,ns
+Puducherry,LAI,6,-0.0373,0.879482,0.963944,False,ns
+Punjab,Temp_C,0,0.2887,0.009884,0.111023,False,ns
+Punjab,Temp_C,1,0.0045,0.968744,0.992777,False,ns
+Punjab,Temp_C,2,-0.1244,0.280891,0.699332,False,ns
+Punjab,Temp_C,3,-0.1842,0.111125,0.467615,False,ns
+Punjab,Temp_C,4,-0.0636,0.587768,0.824035,False,ns
+Punjab,Temp_C,5,0.0038,0.974338,0.992777,False,ns
+Punjab,Temp_C,6,-0.0749,0.528857,0.815461,False,ns
+Punjab,preci,0,0.1279,0.261425,0.687121,False,ns
+Punjab,preci,1,0.1996,0.079696,0.443855,False,ns
+Punjab,preci,2,0.0917,0.427624,0.799791,False,ns
+Punjab,preci,3,-0.0749,0.519949,0.814554,False,ns
+Punjab,preci,4,0.036,0.759417,0.921691,False,ns
+Punjab,preci,5,0.0854,0.469478,0.799791,False,ns
+Punjab,preci,6,0.0913,0.442393,0.799791,False,ns
+Punjab,LAI,0,-0.1328,0.2435,0.687121,False,ns
+Punjab,LAI,1,0.2782,0.013653,0.131722,False,ns
+Punjab,LAI,2,0.0347,0.764503,0.923137,False,ns
+Punjab,LAI,3,0.0685,0.556283,0.81554,False,ns
+Punjab,LAI,4,-0.1238,0.290059,0.704013,False,ns
+Punjab,LAI,5,-0.1135,0.335635,0.736886,False,ns
+Punjab,LAI,6,0.0343,0.773167,0.923975,False,ns
+Rajasthan,Temp_C,0,-0.1194,0.304082,0.713564,False,ns
+Rajasthan,Temp_C,1,-0.195,0.093689,0.464276,False,ns
+Rajasthan,Temp_C,2,-0.0881,0.455327,0.799791,False,ns
+Rajasthan,Temp_C,3,0.0026,0.982266,0.994622,False,ns
+Rajasthan,Temp_C,4,-0.1242,0.298692,0.710681,False,ns
+Rajasthan,Temp_C,5,0.0906,0.452515,0.799791,False,ns
+Rajasthan,Temp_C,6,-0.0936,0.440666,0.799791,False,ns
+Rajasthan,preci,0,0.1229,0.290019,0.704013,False,ns
+Rajasthan,preci,1,0.1109,0.343715,0.736886,False,ns
+Rajasthan,preci,2,0.046,0.697309,0.893369,False,ns
+Rajasthan,preci,3,-0.0151,0.899174,0.968663,False,ns
+Rajasthan,preci,4,0.0176,0.883347,0.963944,False,ns
+Rajasthan,preci,5,-0.035,0.771725,0.923975,False,ns
+Rajasthan,preci,6,-0.0139,0.909206,0.968663,False,ns
+Rajasthan,LAI,0,0.128,0.270636,0.687121,False,ns
+Rajasthan,LAI,1,0.3645,0.001304,0.037049,True,*
+Rajasthan,LAI,2,0.1647,0.160952,0.616983,False,ns
+Rajasthan,LAI,3,0.0318,0.789393,0.923975,False,ns
+Rajasthan,LAI,4,0.1561,0.190357,0.665611,False,ns
+Rajasthan,LAI,5,-0.0754,0.531914,0.815461,False,ns
+Rajasthan,LAI,6,-0.0324,0.789955,0.923975,False,ns
+Tamil Nadu,Temp_C,0,0.2318,0.005499,0.078118,False,ns
+Tamil Nadu,Temp_C,1,0.2222,0.008088,0.097663,False,ns
+Tamil Nadu,Temp_C,2,0.138,0.103928,0.464276,False,ns
+Tamil Nadu,Temp_C,3,0.0215,0.8014,0.92602,False,ns
+Tamil Nadu,Temp_C,4,-0.0781,0.362328,0.73708,False,ns
+Tamil Nadu,Temp_C,5,-0.0234,0.78575,0.923975,False,ns
+Tamil Nadu,Temp_C,6,-0.0074,0.932025,0.973129,False,ns
+Tamil Nadu,preci,0,-0.0984,0.243927,0.687121,False,ns
+Tamil Nadu,preci,1,-0.026,0.759489,0.921691,False,ns
+Tamil Nadu,preci,2,0.0537,0.528901,0.815461,False,ns
+Tamil Nadu,preci,3,0.0562,0.511128,0.806885,False,ns
+Tamil Nadu,preci,4,0.0828,0.334342,0.736886,False,ns
+Tamil Nadu,preci,5,-0.0148,0.863961,0.957875,False,ns
+Tamil Nadu,preci,6,0.0549,0.525813,0.815461,False,ns
+Tamil Nadu,LAI,0,-0.1189,0.158603,0.612842,False,ns
+Tamil Nadu,LAI,1,-0.1426,0.091579,0.464276,False,ns
+Tamil Nadu,LAI,2,-0.1565,0.064859,0.396543,False,ns
+Tamil Nadu,LAI,3,-0.0476,0.577981,0.824035,False,ns
+Tamil Nadu,LAI,4,-0.0288,0.737807,0.913746,False,ns
+Tamil Nadu,LAI,5,-0.0793,0.357184,0.736886,False,ns
+Tamil Nadu,LAI,6,0.0904,0.295014,0.708427,False,ns
+Telangana,Temp_C,0,-0.0233,0.832395,0.939362,False,ns
+Telangana,Temp_C,1,-0.0615,0.578546,0.824035,False,ns
+Telangana,Temp_C,2,-0.1294,0.24373,0.687121,False,ns
+Telangana,Temp_C,3,-0.084,0.453332,0.799791,False,ns
+Telangana,Temp_C,4,-0.0701,0.533779,0.815461,False,ns
+Telangana,Temp_C,5,0.1497,0.184917,0.658606,False,ns
+Telangana,Temp_C,6,-0.0611,0.592631,0.824035,False,ns
+Telangana,preci,0,0.1922,0.078094,0.443855,False,ns
+Telangana,preci,1,0.0634,0.566874,0.819293,False,ns
+Telangana,preci,2,0.2786,0.010754,0.115248,False,ns
+Telangana,preci,3,0.0155,0.890253,0.968361,False,ns
+Telangana,preci,4,0.1286,0.252653,0.687121,False,ns
+Telangana,preci,5,-0.0773,0.495762,0.805935,False,ns
+Telangana,preci,6,-0.0231,0.839732,0.944059,False,ns
+Telangana,LAI,0,-0.0016,0.988731,0.996634,False,ns
+Telangana,LAI,1,0.0516,0.64097,0.859968,False,ns
+Telangana,LAI,2,0.0224,0.840467,0.944059,False,ns
+Telangana,LAI,3,-0.0082,0.941762,0.975384,False,ns
+Telangana,LAI,4,-0.0606,0.591081,0.824035,False,ns
+Telangana,LAI,5,-0.0121,0.915128,0.968663,False,ns
+Telangana,LAI,6,0.082,0.472592,0.799791,False,ns
+Uttar Pradesh,Temp_C,0,-0.0678,0.550296,0.81554,False,ns
+Uttar Pradesh,Temp_C,1,0.004,0.971963,0.992777,False,ns
+Uttar Pradesh,Temp_C,2,-0.2674,0.017957,0.152162,False,ns
+Uttar Pradesh,Temp_C,3,0.1912,0.09581,0.464276,False,ns
+Uttar Pradesh,Temp_C,4,0.0882,0.448848,0.799791,False,ns
+Uttar Pradesh,Temp_C,5,-0.0565,0.630483,0.855402,False,ns
+Uttar Pradesh,Temp_C,6,-0.1353,0.250226,0.687121,False,ns
+Uttar Pradesh,preci,0,0.1049,0.354611,0.736886,False,ns
+Uttar Pradesh,preci,1,-0.0981,0.389813,0.762266,False,ns
+Uttar Pradesh,preci,2,-0.0028,0.980263,0.994622,False,ns
+Uttar Pradesh,preci,3,-0.1051,0.363199,0.73708,False,ns
+Uttar Pradesh,preci,4,0.1242,0.285212,0.700431,False,ns
+Uttar Pradesh,preci,5,0.1118,0.339747,0.736886,False,ns
+Uttar Pradesh,preci,6,0.087,0.461069,0.799791,False,ns
+Uttar Pradesh,LAI,0,0.1391,0.218355,0.678658,False,ns
+Uttar Pradesh,LAI,1,0.0743,0.515063,0.810343,False,ns
+Uttar Pradesh,LAI,2,0.107,0.350922,0.736886,False,ns
+Uttar Pradesh,LAI,3,-0.1473,0.200976,0.670349,False,ns
+Uttar Pradesh,LAI,4,-0.0973,0.403288,0.774563,False,ns
+Uttar Pradesh,LAI,5,0.1453,0.213596,0.678658,False,ns
+Uttar Pradesh,LAI,6,0.1487,0.206147,0.670349,False,ns
+Uttarakhand,Temp_C,0,-0.0074,0.960834,0.989516,False,ns
+Uttarakhand,Temp_C,1,0.1125,0.45673,0.799791,False,ns
+Uttarakhand,Temp_C,2,0.1015,0.507171,0.806864,False,ns
+Uttarakhand,Temp_C,3,0.1017,0.511194,0.806885,False,ns
+Uttarakhand,Temp_C,4,-0.0432,0.783302,0.923975,False,ns
+Uttarakhand,Temp_C,5,0.2689,0.085039,0.446455,False,ns
+Uttarakhand,Temp_C,6,0.0429,0.790066,0.923975,False,ns
+Uttarakhand,preci,0,0.0826,0.580892,0.824035,False,ns
+Uttarakhand,preci,1,-0.1497,0.320823,0.734256,False,ns
+Uttarakhand,preci,2,-0.1404,0.357535,0.736886,False,ns
+Uttarakhand,preci,3,-0.0933,0.546741,0.81554,False,ns
+Uttarakhand,preci,4,-0.1162,0.457972,0.799791,False,ns
+Uttarakhand,preci,5,-0.1153,0.467061,0.799791,False,ns
+Uttarakhand,preci,6,-0.1144,0.476214,0.799791,False,ns
+Uttarakhand,LAI,0,0.0419,0.779737,0.923975,False,ns
+Uttarakhand,LAI,1,-0.1051,0.486771,0.799791,False,ns
+Uttarakhand,LAI,2,0.2441,0.106072,0.464276,False,ns
+Uttarakhand,LAI,3,0.1611,0.296278,0.708427,False,ns
+Uttarakhand,LAI,4,0.0471,0.764128,0.923137,False,ns
+Uttarakhand,LAI,5,0.2939,0.058851,0.377405,False,ns
+Uttarakhand,LAI,6,-0.2594,0.101495,0.464276,False,ns
+West Bengal,Temp_C,0,-0.0285,0.753976,0.921691,False,ns
+West Bengal,Temp_C,1,0.0327,0.720738,0.906553,False,ns
+West Bengal,Temp_C,2,-0.0676,0.461146,0.799791,False,ns
+West Bengal,Temp_C,3,-0.2473,0.006471,0.084817,False,ns
+West Bengal,Temp_C,4,-0.1107,0.230905,0.687121,False,ns
+West Bengal,Temp_C,5,0.0951,0.305424,0.713564,False,ns
+West Bengal,Temp_C,6,0.2232,0.015565,0.136689,False,ns
+West Bengal,preci,0,0.189,0.036255,0.265321,False,ns
+West Bengal,preci,1,0.117,0.199442,0.670349,False,ns
+West Bengal,preci,2,-0.0498,0.587688,0.824035,False,ns
+West Bengal,preci,3,-0.0862,0.349092,0.736886,False,ns
+West Bengal,preci,4,-0.2329,0.010792,0.115248,False,ns
+West Bengal,preci,5,-0.2484,0.006673,0.084817,False,ns
+West Bengal,preci,6,-0.1485,0.110103,0.467615,False,ns
+West Bengal,LAI,0,-0.0177,0.845694,0.945533,False,ns
+West Bengal,LAI,1,0.0851,0.351293,0.736886,False,ns
+West Bengal,LAI,2,0.1335,0.144391,0.566999,False,ns
+West Bengal,LAI,3,0.1389,0.13021,0.528682,False,ns
+West Bengal,LAI,4,0.0298,0.747938,0.921566,False,ns
+West Bengal,LAI,5,-0.0616,0.50784,0.806864,False,ns
+West Bengal,LAI,6,0.0647,0.488485,0.799791,False,ns

@@ -1,0 +1,11 @@
+Disease,Variable,Coefficient,p_value,Significance,AIC,Lower_CI,Upper_CI
+Malaria,Temp_C_lag1,-0.5418,0.0,***,1693.42,-0.8019,-0.2818
+Chikungunya,preci_lag1,0.8086,0.0,***,1867.61,0.4831,1.1342
+Dengue,preci_lag0,1.0743,0.0,***,2223.42,0.7348,1.4137
+Diarrhea,Temp_C_lag6,-0.2394,0.0001,***,2469.45,-0.3621,-0.1166
+Diarrhea,LAI_lag3,-0.2705,0.0002,***,2469.45,-0.4134,-0.1276
+Dengue,Temp_C_lag4,0.4478,0.0003,***,2223.42,0.2058,0.6899
+Cholera,Temp_C_lag3,0.3623,0.0007,***,1702.28,0.152,0.5726
+Diarrhea,preci_lag0,0.2274,0.0035,**,2469.45,0.0745,0.3802
+Malaria,preci_lag0,0.5086,0.004,**,1693.42,0.1625,0.8547
+Malaria,LAI_lag5,-0.2615,0.0451,*,1693.42,-0.5173,-0.0057

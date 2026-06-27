@@ -1,0 +1,6 @@
+Disease,N_obs,ACF_threshold,Sig_ACF_spikes_of_12,Autocorrelation_issue
+Dengue,147,0.165,0,False
+Malaria,119,0.1833,0,False
+Diarrhea,151,0.1628,5,True
+Chikungunya,141,0.1684,4,True
+Cholera,122,0.1811,1,False

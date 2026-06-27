@@ -1,0 +1,6 @@
+Disease,Pearson_Chi2,DF,Ratio,P_value,Overdispersion
+Cholera,162886.01,116,1404.19,0.0,YES
+Malaria,890216.91,113,7878.03,0.0,YES
+Chikungunya,465579.29,136,3423.38,0.0,YES
+Diarrhea,95172.56,147,647.43,0.0,YES
+Dengue,2717178.11,141,19270.77,0.0,YES

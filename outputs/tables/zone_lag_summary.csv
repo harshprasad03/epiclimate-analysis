@@ -1,0 +1,6 @@
+Climate_Zone,Mean,Median,Min,Max,N_States
+Arid,1.0,1.0,0,2,2
+Semi-Arid,3.4,2.0,1,6,5
+Subtropical,1.25,0.5,0,4,4
+Temperate,2.2,1.0,1,5,5
+Tropical,1.57,1.0,0,5,7

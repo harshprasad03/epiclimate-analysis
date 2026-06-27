@@ -1,0 +1,38 @@
+============================================================
+NEGATIVE BINOMIAL MODEL DIAGNOSTICS SUMMARY
+============================================================
+
+1. MODEL COMPARISON (NegBin vs Poisson)
+--------------------------------------------------
+Cholera: NegBin AIC=1702.28, Poisson AIC=95448.28
+Malaria: NegBin AIC=1693.42, Poisson AIC=353344.9
+Chikungunya: NegBin AIC=1867.61, Poisson AIC=142453.85
+Diarrhea: NegBin AIC=2469.45, Poisson AIC=100433.34
+Dengue: NegBin AIC=2223.42, Poisson AIC=644469.56
+
+2. OVERDISPERSION TEST
+--------------------------------------------------
+Cholera: Ratio=1404.19, P=0.0000, Overdispersion=YES
+Malaria: Ratio=7878.03, P=0.0000, Overdispersion=YES
+Chikungunya: Ratio=3423.38, P=0.0000, Overdispersion=YES
+Diarrhea: Ratio=647.43, P=0.0000, Overdispersion=YES
+Dengue: Ratio=19270.77, P=0.0000, Overdispersion=YES
+
+3. SIGNIFICANT VARIABLES
+--------------------------------------------------
+Malaria: Temp_C_lag1 (coef=-0.5418, p=0.0, ***)
+Chikungunya: preci_lag1 (coef=0.8086, p=0.0, ***)
+Dengue: preci_lag0 (coef=1.0743, p=0.0, ***)
+Diarrhea: Temp_C_lag6 (coef=-0.2394, p=0.0001, ***)
+Diarrhea: LAI_lag3 (coef=-0.2705, p=0.0002, ***)
+Dengue: Temp_C_lag4 (coef=0.4478, p=0.0003, ***)
+Cholera: Temp_C_lag3 (coef=0.3623, p=0.0007, ***)
+Diarrhea: preci_lag0 (coef=0.2274, p=0.0035, **)
+Malaria: preci_lag0 (coef=0.5086, p=0.004, **)
+Malaria: LAI_lag5 (coef=-0.2615, p=0.0451, *)
+
+4. DIAGNOSTIC PLOTS SAVED
+--------------------------------------------------
+Residual plots: ../outputs/figures/[disease]_residuals.png
+ACF/PACF plots: ../outputs/figures/[disease]_residual_acf_pacf.png
+Significant coefficients bar plot: ../outputs/figures/significant_coefficients.png
